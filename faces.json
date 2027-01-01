@@ -1,9 +1,17 @@
 {
- "faces": [],
+ "faces": [
+  {
+   "id": "chrono",
+   "title": "Chronograph",
+   "pkg": "com.swissgmt.app.watchfacepush.chrono",
+   "feed": "latest-chrono.json",
+   "needs": 5
+  }
+ ],
  "page": {
-  "version": 2,
-  "file": "page-2.html",
-  "sha256": "d38dd4587907ae085deea3504887f683cf4275da7fd0dd21851a1ea6fc3ea110",
+  "version": 3,
+  "file": "page-3.html",
+  "sha256": "ba8b7a9d583558626c8fc5ade41bc11aca4237435e12b522a4267969e1f392b3",
   "needs": 11
  }
 }
