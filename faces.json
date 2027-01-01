@@ -6,12 +6,19 @@
    "pkg": "com.swissgmt.app.watchfacepush.chrono",
    "feed": "latest-chrono.json",
    "needs": 5
+  },
+  {
+   "id": "analog",
+   "title": "LCD Analog",
+   "pkg": "com.swissgmt.app.watchfacepush.analog",
+   "feed": "latest-analog.json",
+   "needs": 5
   }
  ],
  "page": {
-  "version": 7,
-  "file": "page-7.html",
-  "sha256": "ecc778574fe702c97e56a5b979aca6da4cb085e5cdbf10eb10aaf2e6fc349e9e",
+  "version": 8,
+  "file": "page-8.html",
+  "sha256": "2a344442ffadfdb70d74ae8b76b97b32aaf3c803f334955c5103ed3a09143160",
   "needs": 11
  }
 }
